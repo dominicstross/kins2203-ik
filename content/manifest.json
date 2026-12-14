@@ -9,346 +9,189 @@
       "unitTag": "Week",
       "chapters": [
         {
-          "num": "01",
-          "title": "Chapter 1: What is Kinesiology",
+          "id": "ch01",
+          "number": 1,
+          "title": "Chapter 1",
           "modules": [
             {
-              "id": "1.1",
-              "title": "The Nature of Human Movement & Sub-disciplines",
-              "href": "viewer.html?ch=01&mod=1.1",
-              "status": "Under Development",
-              "locked": true
+              "mod": "1.1",
+              "title": "1.1 The Nature of Human Movement & Sub-disciplines"
             }
-          ],
-          "status": "Under Development",
-          "badge": "Under Development"
+          ]
         },
         {
-          "num": "02",
-          "title": "Chapter 2: Careers in Kinesiology",
+          "id": "ch02",
+          "number": 2,
+          "title": "Chapter 2",
           "modules": [
             {
-              "id": "2.1",
-              "title": "Basic",
-              "href": "viewer.html?ch=02&mod=2.1",
-              "status": "Under Development",
-              "locked": true
+              "mod": "2.1",
+              "title": "2.1 Basic Neuromechanics & Energy Systems"
             }
-          ],
-          "status": "Under Development",
-          "badge": "Under Development"
+          ]
+        },
+        {
+          "id": "ch03",
+          "number": 3,
+          "title": "Chapter 3",
+          "modules": [
+            {
+              "mod": "3.1",
+              "title": "3.1 Professional Pathways in Allied Health & Human Performance"
+            }
+          ]
+        },
+        {
+          "id": "ch05",
+          "number": 5,
+          "title": "Chapter 5",
+          "modules": [
+            {
+              "mod": "5.1",
+              "title": "Module 5.1"
+            }
+          ]
+        },
+        {
+          "id": "ch07",
+          "number": 7,
+          "title": "Chapter 7",
+          "modules": [
+            {
+              "mod": "7.1",
+              "title": "7.1 Chemistry of Energy Production"
+            },
+            {
+              "mod": "07.2",
+              "title": "07.2 Immediate Energy – Phosphagen System"
+            },
+            {
+              "mod": "7.3",
+              "title": "7.3 Short-term Energy – Glycolytic System"
+            },
+            {
+              "mod": "7.4",
+              "title": "7.4 Long-term Energy – Oxidative System"
+            },
+            {
+              "mod": "7.5",
+              "title": "7.5 Energy Systems Interaction"
+            }
+          ]
+        },
+        {
+          "id": "ch09",
+          "number": 9,
+          "title": "Chapter 9",
+          "modules": [
+            {
+              "mod": "09.1",
+              "title": "9.1 Types of Study"
+            },
+            {
+              "mod": "09.3",
+              "title": "9.3 Motion Concepts"
+            },
+            {
+              "mod": "09.4",
+              "title": "9.4 Newton's Laws of Motion"
+            },
+            {
+              "mod": "09.5",
+              "title": "9.5 Fluid Dynamics"
+            },
+            {
+              "mod": "09.6",
+              "title": "9.6 Body Balance and Stability Control"
+            },
+            {
+              "mod": "09.7",
+              "title": "9.7 Qualitative Analysis of Human Motion"
+            }
+          ]
+        },
+        {
+          "id": "ch12",
+          "number": 12,
+          "title": "Chapter 12",
+          "modules": [
+            {
+              "mod": "12.1",
+              "title": "12.1 Conditions for Skill Acquisition"
+            },
+            {
+              "mod": "12.2",
+              "title": "12.2 Stages of Learning a Skill"
+            },
+            {
+              "mod": "12.3",
+              "title": "12.3 Feedback for Skill Learning"
+            },
+            {
+              "mod": "12.4",
+              "title": "12.4 Transfer in Motor Learning"
+            },
+            {
+              "mod": "12.5",
+              "title": "12.5 Designing Effective Practice"
+            }
+          ]
+        },
+        {
+          "id": "ch15",
+          "number": 15,
+          "title": "Chapter 15",
+          "modules": [
+            {
+              "mod": "15.1",
+              "title": "15.1 FITT Principle"
+            },
+            {
+              "mod": "15.2",
+              "title": "15.2 Training Principles"
+            },
+            {
+              "mod": "15.3",
+              "title": "15.3 Components of Physical Fitness - Muscular Strength"
+            },
+            {
+              "mod": "15.4",
+              "title": "15.4 Components of Physical Fitness - Muscular Endurance"
+            },
+            {
+              "mod": "15.5",
+              "title": "15.5 Components of Physical Fitness - Cardiorespiratory Endurance"
+            },
+            {
+              "mod": "15.6",
+              "title": "15.6 Components of Physical Fitness - Flexibility, Body Composition"
+            },
+            {
+              "mod": "15.7",
+              "title": "15.7 Components of Motor Ability"
+            },
+            {
+              "mod": "15.8",
+              "title": "15.8 Fitness Training Activities"
+            }
+          ]
         }
       ]
     },
     {
       "unitTitle": "Unit 2: Physiological & Biomechanical Foundations",
       "unitTag": "Week",
-      "chapters": [
-        {
-          "num": "03",
-          "title": "Chapter 3: What is Anatomy",
-          "modules": [
-            {
-              "id": "3.1",
-              "title": "The Language of Anatomy",
-              "href": "viewer.html?ch=03&mod=3.1",
-              "status": "Under Development",
-              "locked": true
-            },
-            {
-              "id": "3.2",
-              "title": "The Musculoskeletal System",
-              "href": "viewer.html?ch=03&mod=3.2",
-              "status": "Under Development",
-              "locked": true
-            }
-          ]
-        },
-        {
-          "num": "05",
-          "title": "Chapter 5: Muscle Structure and Function",
-          "modules": [
-            {
-              "id": "5.1",
-              "title": "Skeletal Muscle",
-              "href": "viewer.html?ch=05&mod=5.1",
-              "status": "Under Development",
-              "locked": true
-            },
-            {
-              "id": "5.2",
-              "title": "Structure of Muscle",
-              "href": "viewer.html?ch=05&mod=5.2",
-              "status": "Under Development",
-              "locked": true
-            },
-            {
-              "id": "5.3",
-              "title": "Sliding Filament Theory",
-              "href": "viewer.html?ch=05&mod=5.3",
-              "status": "Under Development",
-              "locked": true
-            },
-            {
-              "id": "5.4",
-              "title": "Fiber Types",
-              "href": "viewer.html?ch=05&mod=5.4",
-              "status": "Under Development",
-              "locked": true
-            },
-            {
-              "id": "5.5",
-              "title": "Nerve-Muscle Interaction and Adaptation to Exercise",
-              "href": "viewer.html?ch=05&mod=5.5",
-              "status": "Under Development",
-              "locked": true
-            }
-          ]
-        },
-        {
-          "num": "06",
-          "title": "Chapter 6: Muscles at Work",
-          "modules": [
-            {
-              "id": "6.1",
-              "title": "Types of Muscle Action",
-              "href": "viewer.html?ch=06&mod=6.1",
-              "status": "Under Development",
-              "locked": true
-            },
-            {
-              "id": "6.2",
-              "title": "Factors Influencing Muscle Action - Joint Angle, CSA",
-              "href": "viewer.html?ch=06&mod=6.2",
-              "status": "Under Development",
-              "locked": true
-            },
-            {
-              "id": "6.3",
-              "title": "Factors Influencing Muscle Action - Speed of Movement, Muscle Fiber Type",
-              "href": "viewer.html?ch=06&mod=6.3",
-              "status": "Under Development",
-              "locked": true
-            },
-            {
-              "id": "6.4",
-              "title": "Factors Influencing Muscle Action - Age, Sex",
-              "href": "viewer.html?ch=06&mod=6.4",
-              "status": "Under Development",
-              "locked": true
-            }
-          ]
-        },
-        {
-          "num": "07",
-          "title": "Chapter 7: Energy for Muscular Activity",
-          "modules": [
-            {
-              "id": "7.1",
-              "title": "Chemistry of Energy Production",
-              "status": "Active",
-              "locked": false
-            },
-            {
-              "id": "7.2",
-              "title": "Immediate Energy - Phosphagen System",
-              "status": "Active",
-              "locked": false
-            },
-            {
-              "id": "7.3",
-              "title": "Short-term Energy - Glycolytic System",
-              "status": "Active",
-              "locked": false
-            },
-            {
-              "id": "7.4",
-              "title": "Long-term Energy - Oxidative System",
-              "status": "Active",
-              "locked": false
-            },
-            {
-              "id": "7.5",
-              "title": "Energy Systems Interaction",
-              "status": "Active",
-              "locked": false
-            }
-          ],
-          "status": "Active",
-          "badge": "Active"
-        },
-        {
-          "num": "09",
-          "title": "Chapter 9: The Science of Biomechanics",
-          "modules": [
-            {
-              "id": "9.1",
-              "title": "Types of Study",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "9.2",
-              "title": "Anatomical Directions",
-              "status": "Under Development",
-              "locked": true
-            },
-            {
-              "id": "9.3",
-              "title": "Motion Concepts and Levers",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "9.4",
-              "title": "Newton's Laws of Motion",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "9.5",
-              "title": "Fluid Dynamics",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "9.6",
-              "title": "Body Balance and Stability Control",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "9.7",
-              "title": "Qualitative Analysis of Human Motion",
-              "status": "Under Development",
-              "locked": false
-            }
-          ],
-          "status": "Under Development",
-          "badge": "Under Development"
-        }
-      ]
+      "chapters": []
     },
     {
       "unitTitle": "Unit 3",
       "unitTag": "Week",
-      "chapters": [
-        {
-          "num": "03",
-          "title": "Chapter X: Allied Health, Coaching & Human Performance Careers",
-          "modules": [
-            {
-              "id": "3.1",
-              "title": "Pre-PT, Pre-OT, and Clinical Exercise Pathways",
-              "href": "viewer.html?ch=03&mod=3.1",
-              "status": "Under Development",
-              "locked": true
-            }
-          ],
-          "status": "Under Development",
-          "badge": "Under Development"
-        },
-        {
-          "num": "12",
-          "title": "Chapter 12: Motor Learning in Practice",
-          "modules": [
-            {
-              "id": "12.1",
-              "title": "Conditions for Skill Acquisition",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "12.2",
-              "title": "Stages of Learning a Skill",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "12.3",
-              "title": "Feedback for Skill Learning",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "12.4",
-              "title": "Transfer in Motor Learning",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "12.5",
-              "title": "Designing Effective Practice",
-              "status": "Under Development",
-              "locked": false
-            }
-          ],
-          "status": "Under Development",
-          "badge": "Under Development"
-        }
-      ]
+      "chapters": []
     },
     {
       "unitTitle": "Unit 4",
       "unitTag": "Week",
-      "chapters": [
-        {
-          "num": "15",
-          "title": "Chapter 15: Developing Physical Fitness",
-          "modules": [
-            {
-              "id": "15.1",
-              "title": "FITT Principle",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "15.2",
-              "title": "Training Principles",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "15.3",
-              "title": "Components of Physical Fitness - Muscular Strength",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "15.4",
-              "title": "Components of Physical Fitness - Muscular Endurance",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "15.5",
-              "title": "Components of Physical Fitness - Cardiorespiratory Endurance",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "15.6",
-              "title": "Components of Physical Fitness - Flexibility, Body Composition",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "15.7",
-              "title": "Components of Motor Ability",
-              "status": "Under Development",
-              "locked": false
-            },
-            {
-              "id": "15.8",
-              "title": "Fitness Training Activities",
-              "status": "Under Development",
-              "locked": false
-            }
-          ],
-          "status": "Under Development",
-          "badge": "Under Development"
-        }
-      ]
+      "chapters": []
     }
   ]
 }
